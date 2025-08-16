@@ -1,0 +1,76 @@
+Privacy Policy – Location & AI Features
+
+Effective Date: 14 August 2025
+Last Updated: 14 August 2025
+
+Droppa (“we,” “our,” or “us”) values your privacy and is committed to protecting your personal data. This Privacy Policy explains how Droppa uses Google Maps API and Gemini AI to process your location-based requests and ensures that no personal information is recorded or stored.
+
+1. Data Collection and Usage
+Location Information
+
+When you request location-based information (e.g., “Find nearby restaurants” or “Get directions”), your device may share your approximate or precise location with Droppa.
+
+This location is used only for that single request and is not stored on our servers.
+
+Your location is securely transmitted to Google Maps API to retrieve map data, navigation, or place details.
+
+AI Queries (Gemini AI)
+
+If you ask a question involving location, the text of your query is processed by Gemini AI to generate an appropriate response.
+
+We do not attach any personally identifiable information to your query.
+
+We do not save AI conversation history unless explicitly required for app functionality, and only with your consent.
+
+2. No Data Storage or Tracking
+
+Droppa does not log, store, or retain your location history or any personally identifying information.
+
+Droppa does not track your movements, usage patterns, or identity.
+
+All location data is processed in real time and deleted immediately after fulfilling your request.
+
+3. Third-Party Services
+
+Droppa integrates with:
+
+Google Maps API – for maps, navigation, and place details.
+
+Gemini AI API – for understanding and responding to your queries.
+
+These services process your requests according to their respective privacy policies:
+
+Google Maps API Privacy Policy: https://policies.google.com/privacy
+
+Gemini AI Terms & Privacy: https://policies.google.com/terms
+
+Droppa does not share any personal data with these providers beyond what is necessary to process your request.
+
+4. Data Security
+
+All requests between your device, Droppa, and third-party APIs are encrypted using HTTPS/TLS.
+
+We follow security best practices to prevent unauthorized access to data during transmission.
+
+5. User Control & Consent
+
+You may deny location permissions in your device settings.
+
+If you deny location access, you can still use Droppa’s non-location-based features.
+
+6. Children’s Privacy
+
+Droppa is not designed for children under the age of 13. We do not knowingly collect data from children.
+
+7. Changes to this Policy
+
+We may update this Privacy Policy from time to time. Updates will be posted in the app and will include a revised “Effective Date.”
+
+8. Contact Us
+
+If you have any questions about this Privacy Policy, you can contact us at:
+
+Email: support@droppa.com
+App Name: Droppa
+Company Name: Droppa Technologies
+Address: Accra, Ghana
